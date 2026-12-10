@@ -2,6 +2,8 @@
 
 Play: https://acw44.github.io/sunlit-links/
 
+Midnight Wave (separate tactics demo): https://acw44.github.io/sunlit-links/midnight-wave/
+
 A tiny top-down roguelite built from the core loop of the Sunlit GDD. One HTML file plus a sun icon, plain JavaScript + `<canvas>`, no libraries.
 
 **Run it:** open `index.html` in a modern browser (desktop or phone). On a phone, a local or HTTPS URL works more reliably than `file://` (Add to Home Screen needs a real page URL).
